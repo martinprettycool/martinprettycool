@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**martinprettycool/martinprettycool** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I'm Martín 👋
+Python Backend Developer | FastAPI, PostgreSQL & REST APIs
 
-Here are some ideas to get you started:
+I build backend applications and API integrations, with a focus on database integrity, testing, and reliability. I enjoy understanding how software behaves when requests fail, users retry operations, or systems need to communicate with each other.
+What I work with
+- Backend: Python, FastAPI, REST APIs
+- Databases: PostgreSQL, SQLAlchemy, Alembic
+- Quality: Pytest, debugging, transactional integrity
+- Systems: Linux, Docker, deployment fundamentals
+- Currently learning: workflow automation, webhooks, n8n, and practical AI integrations
+Selected projects
+🍕 Bladys — Restaurant Order & Payment Management
+A restaurant order management backend exploring payment workflows, idempotency, version-based order changes, and PostgreSQL transaction handling.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Stack: Python · FastAPI · PostgreSQL · SQLAlchemy · Alembic · Pytest · Docker
+🌱 AgroServicios — Agricultural Operations Prototype
+A full-stack prototype for structured agricultural inspection records, with relational domain modeling, APIs, automated tests, and a React interface.
+
+Stack: Python · FastAPI · PostgreSQL · React · TypeScript
+🧴 LegacyScent — Perfume Catalog Demo
+A responsive demonstration catalog with search, product formats, and a session-based cart. It is not an operational store.
+
+Stack: React · TypeScript · Vite
+Engineering approach
+I prefer clear requirements, reproducible tests, careful error handling, and software that can be maintained—not just code that works in the happy path.
+Independent projects and prototypes. Descriptions refer to implemented work and do not imply paid client engagements or production certification.
